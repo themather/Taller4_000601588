@@ -22,3 +22,9 @@ Este número cumple con la condición de que yo pueda leer y editar el archivo, 
 Paso 5
 
 cuando intente borrar la caja fuerte el sistema mostro: permission denied
+
+Esto ocurrió porque para borrar un archivo no importan tanto los permisos del archivo, sino los permisos de la carpeta que lo contiene.
+
+Aunque el archivo oro.txt tenía permiso de solo lectura para el dueño, si la carpeta tiene permiso de escritura se puede borrar el archivo.
+
+Al quitar los permisos de escritura de la carpeta CajaFuerte, el sistema no permitió eliminar el archivo. Esto demuestra que los permisos de la carpeta controlan la eliminación de archivos dentro de ella.
