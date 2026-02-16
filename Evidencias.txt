@@ -1,0 +1,554 @@
+    1  ls
+    2  cd
+    3  ls
+    4  cd Descargas/
+    5  ls
+    6  pwd
+    7  /home
+    8  cd ~
+    9  bash
+   10  whoami
+   11  cd *
+   12  cd ~
+   13  pwd
+   14  /home/aula2011
+   15  /home/aula_2011
+   16  cd ~
+   17  pwd
+   18  mkdir Taller1_123
+   19  cd Taller1_123
+   20  mkdir Evidencias Configs
+   21  cd configs
+   22  whoami
+   23  cd *
+   24  cd ~
+   25  pwd
+   26  mkdir Taller1_001
+   27  cd Taller1_123
+   28  mkdir Evidencias Configs
+   29  cd configs
+   30  pwd
+   31  cd ~
+   32  pwd
+   33  rm -r Taller1_001
+   34  ls
+   35  rm -r Taller1_123
+   36  ls
+   37  cd ~
+   38  pwd
+   39  mkdir taller1_123
+   40  rm -r Taller1_123
+   41  rm -r taler1_123
+   42  rm -r taller1_123
+   43  whoami
+   44  pwd
+   45  ls -la
+   46  btop
+   47  exit
+   48  q
+   49  exit
+   50  cb taller1_601588
+   51  cd taller1_601588
+   52  cd Taller1_601588
+   53  ls
+   54  configs
+   55  cd configs
+   56  Respaldo
+   57  ls
+   58  Configs
+   59  cd Conifs
+   60  cd Configs
+   61  cd Respaldo
+   62  cd bitacora_backup_001.txt
+   63  mv Respaldo Evidencias
+   64  mv bitacora_backup_001.txt
+   65  mv bitacora_backup_001.txt Evidencias
+   66  cd . .
+   67  cb . .
+   68  cd ..
+   69  cd Evidencias
+   70  cd bitacora_backup_001.txt
+   71  ls
+   72  pwd
+   73  ls
+   74  ls -l
+   75  ls -a
+   76  cd
+   77  cd Escritorio/
+   78  pwd
+   79  ls
+   80  ls -l
+   81  ls -a
+   82  cd Escritorio/
+   83  pwd
+   84  mkdir SOG1
+   85  ls
+   86  cd SOG1/
+   87  cd ..
+   88  pwd
+   89  cd ..
+   90  pwd
+   91  cd ..
+   92  pwd
+   93  ls
+   94  cd home/aula211/Escritorio/SOG1/
+   95  pwd
+   96  ls
+   97  mkdir c1 c2 c3 
+   98  ls
+   99  .
+  100  touch a1.txt
+  101  pwd
+  102  mkdir c1 c2 c3
+  103  cd c1 c2 c3 
+  104  pwd
+  105  ls
+  106  tee a2.txt
+  107  ls
+  108  nano a3.txt
+  109  ls
+  110  cat a1.txt
+  111  cat a2.txt
+  112  cat a3.txt
+  113  clear
+  114  pwd
+  115  cd S
+  116  cd SOG1
+  117  mkdir SOG1
+  118  pwd
+  119  ls
+  120  cd SOG1/
+  121  cp a1.txt c1
+  122  clear
+  123  cd Escritorio/
+  124  mkdir SOG1
+  125  cd SOG1/
+  126  mkdir c1 c2 c3 
+  127  ls
+  128  cp a1.txt c1
+  129  ls
+  130  ls c1
+  131  cp *.txt c2
+  132  ls c2
+  133  mv a3.txt m3.txt
+  134  ls
+  135  mv m3.txt c3
+  136  ls
+  137  ls c3
+  138  cp -r c2 c3
+  139  ls c3
+  140  cd c1
+  141  pwd
+  142  ls
+  143  ls ..
+  144  ls ../c2
+  145  cd ../c3/c2
+  146  pwd
+  147  ls ../../
+  148  cd ../../../
+  149  pwd
+  150  zip -r SOG1.zip SOG1
+  151  ls
+  152  cd SOG1/
+  153  ls
+  154  rm a1.txt
+  155  ls
+  156  rm -i a2.txt
+  157  ls
+  158  cd c2
+  159  ls
+  160  rm *.txt
+  161  ls
+  162  cd ../../
+  163  pwd
+  164  rm -r SOG1
+  165  ls
+  166  unzip SOG1.zip 
+  167  ls
+  168  ls SOG1
+  169  lc
+  170  ld
+  171  pwd
+  172  ls
+  173  ls-l
+  174  ls -l
+  175  ls -a
+  176  cd Escritorio
+  177  pwd
+  178  mki SO_G2
+  179  mkdir SO_G2
+  180  mkdir SOG2
+  181  cd SOG2/
+  182  cd..
+  183  pwd
+  184  cd..
+  185  cd Escritorio
+  186  mkdir SOG2
+  187  cd..
+  188  cd Escritorio
+  189  mkdir SOG2
+  190  cd Escritorio
+  191  mkdir SOG2
+  192  ls
+  193  cd SOG2/
+  194  cd..
+  195  cd ..
+  196  pwd
+  197  cd ..
+  198  pwd
+  199  cd ..
+  200  pwd
+  201  cd home/aula211/Escritorio/SOG2/
+  202  mkdir c1 c2 c3
+  203  ls
+  204  touch al.txt
+  205  ls
+  206  tee a2.txt
+  207  ls
+  208  nano a3.txt
+  209  LS
+  210  ls
+  211  cat al.txt
+  212  cat a2.txt
+  213  cat a3.txt
+  214  cp al.txt c1
+  215  ls c1
+  216  cp *.txt c2
+  217  ls c2
+  218  mv a3.txt m3.txt
+  219  ls c2
+  220  ls
+  221  mv al.txt a1.txt
+  222  ls
+  223  mv m3.txt c3
+  224  ls c3
+  225  cp -r c2 c3
+  226  ls
+  227  ls c3
+  228  cd ..
+  229  pwd
+  230  zip -r SOG2.zip SOG2
+  231  ls
+  232  cd SOG2
+  233  ls
+  234  rm a2.txt
+  235  ls
+  236  cd c1
+  237  pwd
+  238  ls
+  239  mv al.txt a1.txt
+  240  ls
+  241  ls ..
+  242  ls ../c2
+  243  cd ..
+  244  cd c2
+  245  mv al.txt a1.txt
+  246  ls
+  247  cd ..
+  248  cd c1
+  249  pwd
+  250  cd .. /c3/c2
+  251  pwd
+  252  cd ../c3/c2
+  253  pwd
+  254  ls ../../c1
+  255  pwd
+  256  cd ../../c1
+  257  cd ..
+  258  rm -i a1.txt
+  259  ls
+  260  cd ..
+  261  ls
+  262  rm -r SOG2
+  263  ls
+  264  unzip SOG2.zip
+  265  ls
+  266  rm -r SOG2
+  267  rm -r SOG2.zip
+  268  ls
+  269  tree
+  270  apt instal tree
+  271  .list
+  272  sudo apt install map
+  273  sudo su
+  274  ls -a
+  275  ls -1
+  276  vim
+  277  uname -a
+  278  ps
+  279  clear
+  280  git config --global user.name "matias.diaz"
+  281  sudo apt install git
+  282  git config --global user.name "Matias.diaz"
+  283  git config --global user.emil "matias.diazcordoba@gmail.com"
+  284  git config --list user.name=Matias.diaz
+  285  git config --global user.email "matias.diazcordoba@mail.com"
+  286  git config --list
+  287  git config --global user.email
+  288  git config --global user.email "matias.diazcordoba@gmail.com"
+  289  git config --list
+  290  git config --global user.email
+  291  git config --global --unset user.email
+  292  git config --list
+  293  git config --global --unset user.emil 
+  294  git config --global user.email "matias.diazcordoba@gmail.com"
+  295  git config --list
+  296  mkdir Taller3
+  297  cd Taller3
+  298  git init
+  299  echo "Primer Repositorio en Github" > Readme.md
+  300  ls
+  301  ls -a
+  302  cat README.md
+  303  cat Redme.md
+  304  cat Readme.md
+  305  git add .
+  306  git comit -m "Añadí el README.md"
+  307  git commit -m "añadí el README.md"
+  308  https://github.com/themather/repositorioSO.git
+  309  
+  310  [200~https://github.com/themather/repositorioSO.git
+  311  dd
+  312  https://github.com/themather/repositorioSO.git
+  313  clear
+  314  ~/.bash_history
+  315  history
+  316  clear
+  317  gsettings set org.gnome.desktop.interface text-scaling-factor 2
+  318  gsettings set org.gnome.desktop.interface text-scaling-factor 5
+  319  gsettings set org.gnome.desktop.interface text-scaling-factor 1.25
+  320  clear
+  321  cd ~
+  322  mkdir Taller3_(000601588)
+  323  clear
+  324  cd~
+  325  cd ~
+  326  mkdir Taller3_(000601588)
+  327  cd ~
+  328  mkdir Taller3_(000601588)
+  329  exti
+  330  exit
+  331  dconf reset -f /org/gmome/terminal/
+  332  reset
+  333  cd ~
+  334  mkdir Taller3_(000601588)
+  335  clear
+  336  cd~
+  337  clear
+  338  cd ~
+  339  mkdir Taller3_000601588
+  340  cd Taller3_000601588
+  341  cd ~
+  342  Taller3_000601588
+  343  clear
+  344  cd ~
+  345  mkdir Taller3_000601588
+  346  cd Taller3_000601588
+  347  mkdir Evidencias
+  348  pwd
+  349  ls
+  350  touch bitacora.txt
+  351  echo "Bitacora del taller 3">> bitacora.txt
+  352  rm -r echo "Bitacora del taller 3">> bitacora.txt
+  353  cd ~
+  354  mkdir Taller3_000601588
+  355  mkdir Evidencias
+  356  ls
+  357  cd ~
+  358  mkdir Taller3_000601588
+  359  pwd
+  360  clear
+  361  cd ~
+  362  mkdir Taller3_000601588
+  363  mkdir Evidencias
+  364  cd ~
+  365  mkdir Taller_000601588
+  366  ls
+  367  clear
+  368  cd ~
+  369  mkdir Taller3_000601588
+  370  ls
+  371  cd talle3_000601588
+  372  clear
+  373  rm -r Taller3_000601588
+  374  clear
+  375  cd ~
+  376  mkdir Taller3_000601588
+  377  cd Taller3_000601588
+  378  mkdir Evidencias
+  379  pwd
+  380  ls
+  381  touch bitacora.txt
+  382  echo "bitácora del taller 3" >> bitacora.txt
+  383  ls
+  384  sudo apt update
+  385  sudo apt upgrade
+  386  sudo apt install neofetch
+  387  neofetch
+  388  nano bitacora.txt
+  389  nano
+  390  cat bitacora.txt
+  391  cd /
+  392  cd opt
+  393  sudo mkdir Temporal
+  394  cd Temporal
+  395  sudo touch no_me_borres.txt
+  396  cd ~/Taller3_000601588
+  397  sudo mv /opt/temporal/no_me_borres.txt .
+  398  sudo mv /opt/Temporal/no_me_borres.txt .
+  399  ls
+  400  cp /etc/hostname .
+  401  echo "000601588" >> hostname
+  402  cat hostname
+  403  mv no_me_borres.txt .no_me_borres.txt
+  404  ls -a
+  405  git config --global user.name "Matias.diaz"
+  406  git config --global user.email "matias.diazcordoba@gmail.com"
+  407  git init
+  408  git add .
+  409  git commit -m "Taller 3 completo"
+  410  git branch -M main
+  411  git remote add origin https://github.com/themather/repositorioSO.git
+  412  git push -u origin main
+  413  ls
+  414  git add
+  415  git add Evidencias/
+  416  git commit -m "agrege la carpeta evidencias"
+  417  push
+  418  gti push
+  419  git push
+  420  cd ~
+  421  ls
+  422  cd ~
+  423  tar -czvf Taller3_000601588.tar.gz Taller3_000601588
+  424  cd ~
+  425  nano taller3_enlace.txt
+  426  ls
+  427  pwd
+  428  cd Escritorio/
+  429  cd /
+  430  cd ~
+  431  cd /
+  432  pwd
+  433  cd ~/Escritorio/
+  434  pwd
+  435  man ls
+  436  man pwd
+  437  ls
+  438  mkdir SOG1
+  439  touch a1.txt a2.txt f1.jpg f2.jpg v1.mp3 v2.mp3
+  440  ls
+  441  mv * SOG1
+  442  mv *.txt SOG1/
+  443  ls
+  444  cd SOG1/
+  445  ls
+  446  ls > salida.txt
+  447  cat salida.txt 
+  448  pwd > salida.txt 
+  449  cat salida.txt 
+  450  ls >> salida2.txt
+  451  pwd >> salida2.txt
+  452  cat salida.txt
+  453  cat salida2.txt 
+  454  ls
+  455  file cancion.mp3 
+  456  nano a1.txt
+  457  grep "Hola" a1.txt
+  458  nano a3.txt
+  459  nano a2.txt 
+  460  grep -r "UPB"
+  461  ls | grep jpg
+  462  history
+  463  history | grep "cp"
+  464  ps -A | grep firefox
+  465  pwd
+  466  cd Escritorio
+  467  tee
+  468  pwd 
+  469  cd Escritorio
+  470  mkdir SOG2
+  471  ls
+  472  cd SOG2
+  473  cd /
+  474  pwd
+  475  cd bin bin.usr-is-merged boot cdrom dev etc home lib lib64 lib.usr-is-merged lost+found media mnt opt proc root run sbin sbin.usr-is-merged srv sys tmp usr var 
+  476  cd ~
+  477  pwd
+  478  cd /
+  479  cd ~/Escritorio/SOG2/
+  480  man cp
+  481  man rm-rf
+  482  man rm -rf
+  483  pwd
+  484  touch a1.txt a2.txt a3.txt c1.mp3 c2.mp3 c3.mp3 i1.jpg i2.jpg i3.jpg
+  485  ls
+  486  mkdir m1 m2 m3
+  487  ls
+  488  ls > salida.txt
+  489  ls
+  490  mv salida.txt salida1.txt
+  491  ls
+  492  cat salida1.txt
+  493  pwd > salida1.txt
+  494  cat salida1.txt
+  495  ls >> salida2.txt
+  496  pwd salida2.txt
+  497  cat salida2.txt
+  498  ls
+  499  file cancion.mp3
+  500  ms cancion.mp3 imagen.jpg
+  501  ls
+  502  mv cancion.mp3 imagen.jpg
+  503  ls
+  504  nano texto1.txt
+  505  grep "UPB" texto1.txt
+  506  nano texto2.txt
+  507  nano texto3.txt
+  508  ls
+  509  cat texto3.txt
+  510  grep -r "UPB"
+  511  ls | grep jpg
+  512  history
+  513  history | grep "cp"
+  514  ps -A
+  515  ps -A | grep firefox
+  516  cd ~
+  517  mkdir Taller4_000601588
+  518  cd Taller4_000601588
+  519  touch Evidencias.txt
+  520  ls
+  521  nano confidencial.sh
+  522  touch bitacora.txt
+  523  chmod 000 confidencial.sh
+  524  cat confidencial.sh
+  525  nano confidencial.sh
+  526  ./confidencial.sh
+  527  nano bitacora.txt
+  528  chmod 640 confidencial.sh
+  529  nano bitacora.txt
+  530  mkdir CajaFuerte
+  531  chmod 777 CajaFuerte
+  532  cd CajaFuerte
+  533  touch oro.txt
+  534  chmod 400 oro.txt
+  535  cd ..
+  536  chmod a-w CajaFuerte
+  537  rm CajaFuerte/oro.txt
+  538  nano bitacora.txt
+  539  nano perfil_sistema.sh
+  540  chmod +x perfil_sistema.sh
+  541  ./perfil_sistema.sh
+  542  touch datos1.txt datos2.txt notas.txt
+  543  nano organizador.sh
+  544  chmod +x organizador.sh
+  545  ./organizador.sh
+  546  ls
+  547  ls -1 BackupFinal
+  548  ls -1
+  549  ./organizador.sh
+  550  ls -1 SeguridadNueva
+  551  nano organizador.sh
+  552  ./organizador.sh
+  553  ls -1 ProteccionFinal
+  554  history > Evidencias.txt

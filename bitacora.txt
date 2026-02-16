@@ -1,0 +1,24 @@
+Paso 3: 
+Después de configurar el archivo confidencial.sh con permisos 000, intenté realizar varias acciones.
+
+Cuando intenté leer el archivo usando el comando cat, el sistema mostró el error: Permission denied.
+
+Cuando intenté editar el archivo con nano, el editor no me permitió modificar ni guardar cambios y apareció el mensaje: Permission denied.
+
+Cuando intenté ejecutar el archivo con ./confidencial.sh, el sistema mostró el error: Permission denied.
+
+Esto ocurrió porque el permiso 000 significa que no hay permisos de lectura, escritura ni ejecución para ningún usuario.
+ 
+
+PASO 4:
+El número octal que utilicé fue 640.
+
+6 (rw-) para el dueño: me permite leer y escribir el archivo.
+4 (r--) para el grupo: solo pueden leer el archivo.
+0 (---) para otros: no tienen ningún permiso.
+
+Este número cumple con la condición de que yo pueda leer y editar el archivo, que el grupo solo pueda leerlo y que los demás usuarios no puedan hacer absolutamente nada.
+
+Paso 5
+
+cuando intente borrar la caja fuerte el sistema mostro: permission denied
